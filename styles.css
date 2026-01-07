@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.auth-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.form-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 1.05em;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.button {
+    padding: 12px 30px;
+    font-size: 1.05em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#generateBtn {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 1.1em;
+    padding: 15px;
+}
+
+#generateBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+#generateBtn:active {
+    transform: translateY(0);
+}
+
+.button.secondary {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 2px solid #ddd;
+    font-size: 0.95em;
+    padding: 10px 20px;
+}
+
+.button.secondary:hover {
+    background-color: #667eea;
+    color: white;
+    border-color: #667eea;
+}
+
+.card-section {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.card-section.hidden {
+    display: none;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+    text-align: center;
+}
+
+.card-header h2 {
+    color: white;
+    font-size: 1.8em;
+}
+
+.card-content {
+    padding: 50px 40px;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #fefef9 0%, #fffbf0 100%);
+    position: relative;
+    border: 2px dashed #ddd;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.card-content::before {
+    content: "✨";
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 1.5em;
+}
+
+.card-content::after {
+    content: "✨";
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 1.5em;
+}
+
+.card-content p {
+    font-size: 1.3em;
+    line-height: 1.9;
+    color: #2c3e50;
+    text-align: center;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    max-width: 100%;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.card-footer {
+    background-color: #f9f9f9;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    .form-section {
+        padding: 20px;
+    }
+    
+    .card-content {
+        padding: 20px;
+    }
+    
+    .card-content p {
+        font-size: 1.1em;
+    }
+}
